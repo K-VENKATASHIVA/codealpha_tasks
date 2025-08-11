@@ -1,0 +1,6 @@
+Stock Portfolio Summary
+AAPL: 10 shares × $180 = $1800
+MSFT: 10 shares × $320 = $3200
+TSLA: 6 shares × $250 = $1500
+
+Total Investment Value: $6500
